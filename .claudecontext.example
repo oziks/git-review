@@ -1,0 +1,58 @@
+# Custom Context for git-review
+
+This file contains custom rules and context that will be added to the code review prompt.
+Copy this file to `.claudecontext` or any name you prefer, and customize it for your project.
+
+## Project-Specific Rules
+
+### Code Style
+- Use TypeScript strict mode
+- Prefer functional programming patterns over classes
+- Always use async/await instead of Promise chains
+- Use const for all variables unless they need to be reassigned
+
+### Security Requirements
+- Never store secrets in code
+- Always validate user input at API boundaries
+- Use parameterized queries for database operations
+- Implement rate limiting on all public endpoints
+
+### Testing Requirements
+- All new features must include unit tests
+- Test coverage must be above 80%
+- Include edge cases and error scenarios
+- Use descriptive test names that explain the behavior
+
+### Performance Guidelines
+- Avoid N+1 queries
+- Use database indexes for frequently queried fields
+- Implement caching for expensive operations
+- Profile code before optimizing
+
+### Documentation Standards
+- Add JSDoc comments for all exported functions
+- Document complex algorithms with inline comments
+- Update README.md when adding new features
+- Include examples in documentation
+
+## Domain-Specific Context
+
+This is a CLI tool for AI-powered code reviews. When reviewing:
+- Focus on CLI usability and error messages
+- Check for proper error handling and validation
+- Ensure security best practices (no shell injection, path traversal, etc.)
+- Verify that the tool works across platforms (macOS, Linux, Windows)
+
+## Review Priorities
+
+1. **Security**: Highest priority - flag any security vulnerabilities
+2. **Correctness**: Ensure the code does what it's supposed to do
+3. **Maintainability**: Code should be easy to understand and modify
+4. **Performance**: Important but not at the cost of readability
+
+## Additional Guidelines
+
+- Be constructive and specific in feedback
+- Suggest concrete improvements with code examples
+- Recognize good patterns and practices
+- Focus on teaching, not just pointing out issues

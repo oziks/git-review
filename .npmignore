@@ -1,0 +1,39 @@
+# Source files (only publish dist/)
+src/
+tsconfig.json
+.eslintrc.js
+.prettierrc
+
+# Development files
+node_modules/
+*.log
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Test files
+test/
+tests/
+*.test.ts
+*.spec.ts
+
+# Documentation (keep README.md)
+.github/
+docs/
+
+# Config (keep config.example.toml)
+.git-review/
+
+# Build artifacts
+*.tsbuildinfo
